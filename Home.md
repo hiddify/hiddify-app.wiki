@@ -110,3 +110,20 @@ total=<total>
 
 The usage information will be fetched by HEAD option whenever user open the application or every 1 minute (when user is focused in the application)
 If any of those fields are empty the corresponding data will not be shown.
+
+
+
+# if you can not modify HTTP header (e g. In GitHub)
+You can add headers in the first 10 lines of the file with skip characters such as `//` for json  or `#` for Yaml and sub links
+
+E.g.,
+
+```
+#profile-title: Hiddify
+#profile-title: base64:base64string
+#profile-update-interval: 1
+#subscription-userinfo: upload=455727941; download=6174315083; total=1073741824000; expire=1671815872
+#support-url: https://t.me/hiddify
+#profile-web-page-url: https://hiddify.com
+
+```
