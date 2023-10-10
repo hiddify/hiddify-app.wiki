@@ -77,5 +77,52 @@ In all distributions, git is installed in the `Home` path of the user.
 ```
 git version
 ```
+</details>
 
 ## Using `git` to develop HiddifyNext
+- First you need to `fork` the project. For this, if you intend to `fork` the project, execute the following command.
+
+```
+git clone https://github.com/hiddify/hiddify-next.git
+```
+- Wait a while for the project files to be copied.
+- Now you have to create a branch of the project to work on it. To do this, first choose a name for the branch. For example, suppose we choose the branch name `Hiddify-develop`. Now run the following commands.
+
+```
+git branch Hiddify-develop
+git checkout Hiddify-develop
+```
+- Now apply your desired changes to the files using any tool. It is recommended to use `VSCode`.
+- Do not forget that the path of all the files in the mentioned folders is in the installation stage.
+- Now, when you have applied your desired changes, you must also register the changes in `git`. Therefore, run the following commands in the terminal in order.
+- First, announce the changes to `git` with the following command.
+
+```
+git add
+```
+
+- Then commit the changes. You need to provide an explanation for the changes here.
+```
+git commit -m "a short description of the change"
+```
+For example, if the changes you are looking for are related to the core department, you can write such an explanation.
+```
+git commit -m "add some features to the core"
+```
+
+There is no problem if the explanations of this section are many, and by the way, it is recommended that the explanations be as complete and comprehensive as possible.
+
+At this point, the changes have been successfully imported into the `git` system. Now you need to push the changes to `GitHub`. To do this, run the following command.
+
+```
+git push
+```
+
+Here, your GitHub account details will be asked. You need to enter your `username` and `password` on GitHub.
+
+- Now log in to your GitHub account and open the forked project. It has a path as follows:
+
+`https://github.com/<your_username>/hiddify-config`
+
+- Now you will see a `banner` that informs you that your `branch` is one step ahead of the main project. To `merge` the changes with the main project, click `Contribute` and `Open a pull request`.
+- It's done, the changes have been sent to the project. Now, after the approval of the project manager, your changes will be added to the project.
