@@ -216,3 +216,6 @@ It means that it has x or executable permission and you can run it easily. Other
 </details>
 
 <br>
+
+## How to use the app
+In order to know how to use this app please take a look at this [article](https://github.com/hiddify/hiddify-next/wiki/How-to-use-HiddifyNext-app).
