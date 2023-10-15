@@ -28,6 +28,6 @@
 <div align=center>
 
 [گزارش اشکالات](https://github.com/hiddify/hiddify-config/issues)&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;[کانال تلگرام](https://t.me/hiddify) &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;
-[گروه تلگرام رفع اشکال](https://t.me/hiddify_board)
+[گروه رفع اشکال تلگرام](https://t.me/hiddify_board)
 
 </div>
