@@ -15,6 +15,6 @@ Hiddify-Next is a client based on [Sing-box](https://github.com/SagerNet/sing-bo
 ***
 
 ### Table of Contents
-- [Installation guide](https://github.com/hiddify/hiddify-next/wiki/How-to-install-HiddifyNext-app)
-- [How to use the app](https://github.com/hiddify/hiddify-next/wiki/Tutorial-for-HiddifyNext-app)
+- [How to install the app](https://github.com/hiddify/hiddify-next/wiki/How-to-install-HiddifyNext-app)
+- [How to use the app](https://github.com/hiddify/hiddify-next/wiki/How-to-use-HiddifyNext-app)
 - [URL Scheme](https://github.com/hiddify/hiddify-next/wiki/URL-Scheme)
