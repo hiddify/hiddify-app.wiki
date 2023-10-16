@@ -1,6 +1,6 @@
 
 
-[💲Donation](https://github.com/hiddify/hiddify-config/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞 BugReport](https://github.com/hiddify/hiddify-next/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[💲Donation](https://github.com/hiddify/hiddify-server/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞 BugReport](https://github.com/hiddify/hiddify-next/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 [📣 Telegram Channel](https://t.me/hiddify)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🛅 Telegram Group](https://t.me/hiddify_board/5)
 ***
