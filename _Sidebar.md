@@ -6,7 +6,7 @@
 ***
 <div markdown="1" dir="rtl">
 
-[💲حمایت‌مالی](https://github.com/hiddify/hiddify-next/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞گزارش‌باگ](https://github.com/hiddify/hiddify-config/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[💲حمایت‌مالی](https://github.com/hiddify/hiddify-server/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞گزارش‌باگ](https://github.com/hiddify/hiddify-next/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 [📣 کانال‌تلگرام](https://t.me/hiddify)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🛅 گروه تلگرام](https://t.me/hiddify_board)
 
