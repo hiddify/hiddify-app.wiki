@@ -126,3 +126,6 @@ Here, your GitHub account details will be asked. You need to enter your `usernam
 
 - Now you will see a `banner` that informs you that your `branch` is one step ahead of the main project. To `merge` the changes with the main project, click `Contribute` and `Open a pull request`.
 - It's done, the changes have been sent to the project. Now, after the approval of the project manager, your changes will be added to the project.
+
+
+For detailed information about contributing to the codes see [this guideline](https://github.com/hiddify/hiddify-next/blob/main/CONTRIBUTING.md).
