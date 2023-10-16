@@ -128,4 +128,4 @@ Here, your GitHub account details will be asked. You need to enter your `usernam
 - It's done, the changes have been sent to the project. Now, after the approval of the project manager, your changes will be added to the project.
 
 
-For detailed information about contributing to the codes see [this guideline](https://github.com/hiddify/hiddify-next/blob/main/CONTRIBUTING.md).
+The app is developed using [Flutter](https://flutter.dev) and [Go](https://go.dev). For more information you can read through our [Contribution Guidelines](https://github.com/hiddify/hiddify-next/blob/main/CONTRIBUTING.md) for development.
