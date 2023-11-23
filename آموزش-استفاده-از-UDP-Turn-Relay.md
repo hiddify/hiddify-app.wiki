@@ -41,30 +41,32 @@ relay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm
 </div>
 
 
+ابتدا اطلاعات ریلی را با استفاده Encoder تبدیل به UTF-8 می‌کنید. به عنوان مثال از [این Encoder](https://www.urlencoder.org/) می‌توانید استفاده کنید که نتیجه خروجی آن به شکل زیر است:
+
+<div dir="ltr">
+
+```
+relay=turn%3A%2F%2Fbalelivekit%3AGygZPHQSgAV7L5L8%40meet-turn.bale.sh%3A443%3Frealm%3Dbale.ai
+```
+</div>
+
+
 حالا اگر یک کانفیگ هیستریا که بر پایه UDP است به شکل زیر داشته باشیم:
 
 <div dir="ltr">
 
 ```
-hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1
+hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1#test
 ```
 </div>
 
-ابتدا لینک هیستریا را با استفاده Encoder تبدیل به UTF-8 می‌کنید. به عنوان مثال از [این Encoder](https://www.urlencoder.org/) می‌توانید استفاده کنید که نتیجه خروجی آن به شکل زیر است:
+
+در نهایت اطلاعات Encode شده مربوط به ریلی (پیام‌رسان) را در انتهای لینک هیستریا اضاقه می‌کنیم. برای این کار ابتدا یک `&` می‌گذاریم و لینک را دقیقا قبل از `#` کپی می‌کنیم.
 
 <div dir="ltr">
 
 ```
-hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1
-```
-</div>
-
-با اضافه کردن اطلاعات مربوط به پیام‌رسان به لینک زیر می‌رسیم:
-
-<div dir="ltr">
-
-```
-relay=hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)
+hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1&relay=turn%3A%2F%2Fbalelivekit%3AGygZPHQSgAV7L5L8%40meet-turn.bale.sh%3A443%3Frealm%3Dbale.ai#test
 ```
 </div>
 
