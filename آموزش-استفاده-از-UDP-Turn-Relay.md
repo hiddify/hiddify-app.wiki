@@ -36,7 +36,7 @@ relay=urlencoded(turn://user:pass@host:port?realm=t)
 <div dir="ltr">
 
 ```
-relay=urlenrelay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
+relay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
 ```
 </div>
 
@@ -50,12 +50,21 @@ hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&ob
 ```
 </div>
 
+ابتدا لینک هیستریا را با استفاده Encoder تبدیل به UTF-8 می‌کنید. به عنوان مثال از [این Encoder](https://www.urlencoder.org/) می‌توانید که استفاده کنید که نتیجه خروی آن به شکل زیر است:
+
+<div dir="ltr">
+
+```
+hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1
+```
+</div>
+
 با اضافه کردن اطلاعات مربوط به پیام‌رسان به لینک زیر می‌رسیم:
 
 <div dir="ltr">
 
 ```
-hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1&relay=urlenrelay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
+relay=hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
 ```
 </div>
 
