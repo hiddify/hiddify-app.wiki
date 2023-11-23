@@ -36,7 +36,7 @@ relay=urlencoded(turn://user:pass@host:port?realm=t)
 <div dir="ltr">
 
 ```
-relay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
+relay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)
 ```
 </div>
 
@@ -64,7 +64,7 @@ hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3F
 <div dir="ltr">
 
 ```
-relay=hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)coded(turn://user:pass@host:port?realm=t)
+relay=hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)
 ```
 </div>
 
