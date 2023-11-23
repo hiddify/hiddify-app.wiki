@@ -27,21 +27,22 @@ For example, in Bale messenger (an Iranian Messenger), these parameters are as f
 relay=urlencoded(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)
 ```
 
+First, you convert this information to UTF-8 using an Encoder. For example, you can use [this Encoder](https://www.urlencoder.org/), the output of which is as follows:
+
+```
+relay=turn%3A%2F%2Fbalelivekit%3AGygZPHQSgAV7L5L8%40meet-turn.bale.sh%3A443%3Frealm%3Dbale.ai
+```
+
 Now if we have a hysteria configuration based on UDP as follows:
 
 ```
-hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1
-```
-First, you convert the Hysteria link to UTF-8 using Encoder. For example, you can use [this Encoder](https://www.urlencoder.org/), the output of which is as follows:
-
-```
-hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1
+hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1#test
 ```
 
-By adding information about the messenger, we reach the following link:
+Finally, we add the encoded information related to the relay (messenger) at the end of the hysteria link. For this, we first put an `&` and copy the link before `#` as below:
 
 ```
-relay=hysteria2%3A%2F%2F87543215-15ac-54f6-3895-34e4e931f5b4%4045.120.34.46%3A11464%3Fhiddify%3D1%26obfs%3Dsalamander%26obfs-password%3Dbdgf%21huy678559j89GrTu%26sni%3Dwww.speedtest.net%26insecure%3D1(turn://balelivekit:GygZPHQSgAV7L5L8@meet-turn.bale.sh:443?realm=bale.ai)
+hysteria2://87543215-15ac-54f6-3895-34e4e931f5b4@45.120.34.46:11464?hiddify=1&obfs=salamander&obfs-password=bdgf!huy678559j89GrTu&sni=www.speedtest.net&insecure=1&relay=turn%3A%2F%2Fbalelivekit%3AGygZPHQSgAV7L5L8%40meet-turn.bale.sh%3A443%3Frealm%3Dbale.ai#test
 ```
 
 You can import this link in the Hiddify-Next program and because this program supports the UDP Turn Relay protocol, you can use this feature.
