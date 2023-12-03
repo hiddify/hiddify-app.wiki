@@ -104,7 +104,11 @@ If the `DNS` field exists in the response header, and the user did not set his/h
 
 #### Example
 
+<div align=center>
+
 ![image](https://user-images.githubusercontent.com/114227601/230938537-db2b697c-fa58-41fb-a2d7-b11f749d5de8.png)
+</div>
+
 In this example:
 ```
 پروفایل یک = <name>
