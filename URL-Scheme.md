@@ -12,17 +12,37 @@ We extend the protocol defined [here](https://docs.cfw.lbyczf.com/contents/urlsc
 Supports quick import of configuration files using URL Scheme:
 
 ```
-hiddify://install-sub?url=<encoded v2ray config URI>#<name>
-hiddify://install-config?url=<encoded v2ray config URI>#<name>
-hiddify://install-proxy?url=<encoded v2ray proxy share link>#<name>
+hiddify://import/<sublink>#name
+
 vmess://....
 vless://...
 ss://...
 trojan://...
 ```
-### Examples:
 
-##### Example Sub link content
+`<sublink>` is either clash link, singbox link, v2ray sublink, or single proxy link 
+
+
+
+<details><summary>deprecated</summary>
+
+```
+hiddify://install-sub?url=<encoded v2ray config URI>#<name> 
+hiddify://install-config?url=<encoded v2ray config URI>#<name>
+hiddify://install-proxy?url=<encoded v2ray proxy share link>#<name>
+```
+</details>
+
+
+### Examples:
+#### Example Deeplink
+```
+hiddify://import/https://hiddify.com/autosub#name
+hiddify://import/trojan://your_password@aws-ar-buenosaires-1.f1cflineb.com:443#name
+```
+
+##### Example Sub link content 
+###### v2ray format
 ```
 # http_WS_direct_vless تست 
 vless://64177752-4266-4e00-94e3-1b8ececc6623@ip.sslip.io:80?security=none&sni=ip.sslip.io&type=ws&alpn=http/1.1&path=/2LBLzR6NsjNkCN830caotU&host=ip.sslip.io&encryption=none&fp=chrome&headerType=None#http_WS_direct_vless_تست
@@ -65,13 +85,22 @@ trojan://your_password@aws-ar-buenosaires-1.f1cflineb.com:443?host=aws-ar-buenos
 wg://[server]:222/?pk=[private_key]&local_address=10.0.0.2/24&peer_pk=[peer_public_key]&pre_shared_key=[pre_shared_key]&workers=[workers]&mtu=[mtu]&reserved=0,0,0
 
 ```
-
-##### Example Encoded Proxy link 
-Only a single proxy is supported
+###### v2ray link format
 ```
-vless%3A%2F%2F64177752-4266-4e00-94e3-1b8ececc6623%40ip.sslip.io%3A80%3Fsecurity%3Dnone%26sni%3Dip.sslip.io%26type%3Dws%26alpn%3Dhttp%2F1.1%26path%3D%2F2LBLzR6NsjNkCN830caotU%26host%3Dip.sslip.io%26encryption%3Dnone%26fp%3Dchrome%26headerType%3DNone%23http_WS_direct_vless_%D8%AA%D8%B3%D8%AA%0A
-```
+#normal exmaple
+hiddify://import/https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/fe3637db4ece53e56ac99ea09dbefa34466f280f/sub/normal/mix
 
+#base64 example
+hiddify://import/https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/fe3637db4ece53e56ac99ea09dbefa34466f280f/sub/base64/mix
+```
+###### Singbox format
+```
+hiddify://import/https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/fe3637db4ece53e56ac99ea09dbefa34466f280f/singbox/sfasfi/mixLite.json
+```
+##### Clash format
+```
+hiddify://import/https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/d6ce7b907eeb58abf503c283af192e7bc915d143/clash/mix.yml
+```
 
 # Profile Title:
 We use the first item from the following list if it is not empty or null
