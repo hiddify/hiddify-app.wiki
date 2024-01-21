@@ -201,3 +201,38 @@ E.g.,
 #profile-web-page-url: https://hiddify.com
 
 ```
+
+# Fragment Parameters 
+If you want to use Fragment in your links, you have to consider the following parameters 
+
+```
+fgsize=number-number
+fgsleep=number-number
+```
+
+For example, you just need to put the following information in your links
+
+`&fgsize=10-100&fgsleep=100-200`
+
+# MUX parameter 
+If you want to setup Mux parameters in your link
+
+```
+mux=smux/h2mux/yamux
+  "mux_max": 4, //number
+  "mux_min": 4, //number
+  "mux_pad": true/false,
+   "mux_down": 100, //number mbps
+   "mux_up": 100,//number mbps
+
+```
+
+- `mux_max` is the maximum number of mux to be applied on packets.
+
+- `mux_min` is the minimum number of mux to be applied on packets. 
+
+- `mux_pad` is a true or false parameter which turns on or off this feature on MUX. 
+
+- `mux_down` is the download bandwidth for MUX in mbps. 
+
+- `mux_up` is the upload bandwidth for MUX in mbps. 
