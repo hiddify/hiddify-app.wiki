@@ -218,12 +218,12 @@ For example, you just need to put the following information in your links
 If you want to setup Mux parameters in your link
 
 ```
-mux=smux/h2mux/yamux
-  "mux_max": 4, //number
-  "mux_min": 4, //number
-  "mux_pad": true/false,
-   "mux_down": 100, //number mbps
-   "mux_up": 100,//number mbps
+mux : "smux/h2mux/yamux"
+mux_max : "number" e.g. 6
+mux_min : "number" e.g. 2
+mux_pad : "true/false"
+mux_down : "number in mbps" e.g. 100
+mux_up : "number in mbps" e.g. 200
 
 ```
 
