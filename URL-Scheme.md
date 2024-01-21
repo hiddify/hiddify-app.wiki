@@ -227,12 +227,21 @@ mux=smux/h2mux/yamux
 
 ```
 
-- `mux_max` is the maximum number of mux to be applied on packets.
+Here: 
 
-- `mux_min` is the minimum number of mux to be applied on packets. 
+- `mux` can be one of `smux`, `yamux`, `h2mux`
 
-- `mux_pad` is a true or false parameter which turns on or off this feature on MUX. 
+
+
+
+- `mux_max` is the maximum number of connections.
+
+- `mux_min` is the minimum number of streams.
+
+- `mux_pad` is a true or false parameter which turns on or off this feature on MUX. It Should be the same with the server.
 
 - `mux_down` is the download bandwidth for MUX in mbps. 
 
 - `mux_up` is the upload bandwidth for MUX in mbps. 
+
+Example: `mux=smux&mux_max=4&mux_min=0&mix_pad=false&mux_up=10&mux_down=10`
