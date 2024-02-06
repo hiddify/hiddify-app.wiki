@@ -206,13 +206,12 @@ E.g.,
 If you want to use Fragment in your links, you have to consider the following parameters 
 
 ```
-fgsize=number-number
-fgsleep=number-number
+&fragment=size,sleep,hellotls
 ```
 
 For example, you just need to put the following information in your links
 
-`&fgsize=10-100&fgsleep=100-200`
+`&fragment=10-100,100-200,hellotls`
 
 # MUX parameter 
 If you want to setup Mux parameters in your link
