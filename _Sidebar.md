@@ -1,13 +1,3 @@
+This wiki page is moved [here](https://hiddify.com/manager). Please find latest updated articles there.
 
-
-[💲Donation](https://github.com/hiddify/hiddify-server/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞 BugReport](https://github.com/hiddify/hiddify-next/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-[📣 Telegram Channel](https://t.me/hiddify)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🛅 Telegram Group](https://t.me/hiddify_board/5)
-***
-<div markdown="1" dir="rtl">
-
-[💲حمایت‌مالی](https://github.com/hiddify/hiddify-server/wiki/Support)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🐞گزارش‌باگ](https://github.com/hiddify/hiddify-next/issues)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-[📣 کانال‌تلگرام](https://t.me/hiddify)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[🛅 گروه تلگرام](https://t.me/hiddify_board)
-
-</div>
+این ویکی به [اینجا](https://hiddify.com/fa/manager) منتقل شده است. لطفا آخرین آپدیت‌ها و مقاله‌ها را آنجا دنبال کنید.
