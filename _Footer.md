@@ -1,10 +1,13 @@
-This wiki page is moved [here](https://hiddify.com/manager). Please find latest updated articles there.
+This wiki page is moved [here](https://hiddify.com/app). Please find latest updated articles there.
 
 <div dir="rtl">
 
-این ویکی به [اینجا](https://hiddify.com/fa/manager) منتقل شده است. لطفا آخرین آپدیت‌ها و مقاله‌ها را آنجا دنبال کنید.
+این ویکی به [اینجا](https://hiddify.com/fa/app) منتقل شده است. لطفا آخرین آپدیت‌ها و مقاله‌ها را آنجا دنبال کنید.
 </div>
-
+<br>
+<br>
+<br>
+<br>
 
 <div align=center>
 <h2> Donation and support &nbsp;&nbsp;&nbsp;&nbsp; از ما حمایت کنید </h2>
